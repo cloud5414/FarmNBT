@@ -1,5 +1,5 @@
 name: FarmNBT
-version: '1.0'
+version: ${version}
 main: com.snowpegeon.farmnbt.FarmNBT
 api-version: '1.21.4'
 depend: [Logger]
